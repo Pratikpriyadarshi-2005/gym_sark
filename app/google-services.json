@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1036752980085",
+    "project_id": "gym-sark",
+    "storage_bucket": "gym-sark.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1036752980085:android:0509ff25e38853631d903c",
+        "android_client_info": {
+          "package_name": "com.example.gymsark"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmLB_T4axNTwStw_NnXTr0c426hhQwCnM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
